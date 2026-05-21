@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Social AI OS - Auto Reply Module",
+  "description": "Auto Reply Comment System built with Node.js, Claude AI, Facebook Graph API, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
